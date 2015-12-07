@@ -1,7 +1,7 @@
-Welcome to the Thriftory wiki!
+#Welcome to the Thriftory wiki!
 
-Plans for Thriftory include:
--Stats page
+##Plans for Thriftory include:
+###Stats page
 *  graphs pulling from all data, not current_user
 -Costs page: 
 * add item line color to indicate profit/loss
