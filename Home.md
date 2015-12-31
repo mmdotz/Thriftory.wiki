@@ -11,3 +11,6 @@
 ###Inventory
 *  paginate in React component?
 
+###Testing
+* exploring Rspec for BDD 
+
