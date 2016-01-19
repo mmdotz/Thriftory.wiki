@@ -12,5 +12,4 @@
 *  paginate in React component?
 
 ###Testing
-* exploring Rspec for BDD 
-
+* Minitest tests added 2016
