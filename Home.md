@@ -9,9 +9,6 @@
 * format sums at bottom to line up
 * paginate
 
-###Add inventory
-* quantity must be greater than 0
-
 ###Inventory
 *  paginate in React component?
 
