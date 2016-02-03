@@ -14,8 +14,6 @@
 
 ###Sources
 *  add ability to see distance from current_user by year source was added
-*  source delete should only be an option if there are no items with that source
-
 
 ###Testing
 * Minitest tests added 2016
