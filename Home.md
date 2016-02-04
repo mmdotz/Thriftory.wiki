@@ -5,9 +5,10 @@
 *  graphs pulling from all data, not current_user
 
 ###Costs page
-* add item line color to indicate profit/loss
-* format sums at bottom to line up
-* paginate
+*  add item line color to indicate profit/loss
+*  format sums at bottom to line up
+*  paginate
+*  only integers, add floats everywhere
 
 ###Inventory
 *  paginate in React component?
