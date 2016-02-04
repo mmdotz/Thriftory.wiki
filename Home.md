@@ -9,6 +9,7 @@
 *  format sums at bottom to line up
 *  paginate
 *  only integers, add floats everywhere
+*  right justify column to line up decimals
 
 ###Inventory
 *  paginate in React component?
