@@ -18,4 +18,5 @@
 *  add ability to see distance from current_user by year source was added
 
 ###Testing
-* Minitest tests added 2016
+*  Minitest tests added 2016
+*  remove unnecessary generated controller tests
