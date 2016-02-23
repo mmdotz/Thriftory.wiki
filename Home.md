@@ -1,5 +1,20 @@
 #Welcome to the Thriftory wiki!
 
+##Why this app?
+1.   The problem: 
+Two friends who liked to buy and resell items from yard sales, estate auctions and craigslist were tracking inventory via pen and paper, transferring the data to an excel spreadsheet, taking photos with a digital camera then uploading those photos later having no connection to which item it was for. Inventory was difficult to track, view at a glance and derive reports from.
+
+2.   The solution: 
+Create a one-stop-shop to collect data on items on first touch
+* Collect item information such as description, source, cost, and upload photos immediately
+* Calculate mileage to source for tax purposes
+* Calculate profit and loss for each item and inventory overall
+* Record sales, shipping and other information as it happens
+* See Thriftory statistics at a glance 
+* Search by category or by item keyword
+* Export to Excel-ready format
+
+
 ##Plans for Thriftory include:
 ###Stats page
 *  graphs pulling from all data, not current_user
