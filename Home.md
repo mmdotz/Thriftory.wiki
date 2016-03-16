@@ -31,6 +31,7 @@ Create a one-stop-shop to collect data on items on first touch
 ###Inventory
 *  paginate in React component?
 *  move Elasticsearch to partial for inclusion on Categories search page, style
+*  push to Heroku with Bonsai 
 
 ###Sources
 *  add ability to see distance from current_user by year source was added
