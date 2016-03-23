@@ -30,12 +30,12 @@ Create a one-stop-shop to collect data on items on first touch
 
 ###Inventory
 *  paginate in React component?
-*  move Elasticsearch to partial for inclusion on Categories search page, style
-*  push to Heroku with Bonsai 
+*  move Elasticsearch to partial for inclusion on Categories search page, style -- this was added then scrapped as Heroku add-on requirement for Bonsai is paid only. See Elasticsearch branch for code.
 
 ###Sources
 *  add ability to see distance from current_user by year source was added
 
 ###Testing
-*  Minitest tests added 2016
+*  Minitest tests added 2016: Unit, Spec, Capybara. Selenium removed for speed and accuracy enhancement.
 *  remove unnecessary generated controller tests
+*  Travis CI added in branch, in progress 3/2016
