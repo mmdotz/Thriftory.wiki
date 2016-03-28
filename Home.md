@@ -32,6 +32,7 @@ Create a one-stop-shop to collect data on items on first touch
 *  paginate in React component?
 *  move Elasticsearch to partial for inclusion on Categories search page, style -- this was added then scrapped as Heroku add-on requirement for Bonsai is paid only. See Elasticsearch branch for code.
 *  create default "no image" image for new items
+*  limit photos to 3 on show page, format side by side
 
 ###Sources
 *  add ability to see distance from current_user by year source was added
