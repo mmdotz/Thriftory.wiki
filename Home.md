@@ -39,3 +39,4 @@ Create a one-stop-shop to collect data on items on first touch
 *  Minitest tests added 2016: Unit, Spec, Capybara. Selenium removed for speed and accuracy enhancement.
 *  remove unnecessary generated controller tests
 *  Travis CI added in branch, in progress 3/2016
+*  Add teardown to all tests!
