@@ -18,8 +18,6 @@ Create a one-stop-shop to collect data on items on first touch
 
 
 ##Plans for Thriftory include:
-###Stats page
-*  graphs pulling from all data, not current_user
 
 ###Costs page
 *  add item line color to indicate profit/loss
