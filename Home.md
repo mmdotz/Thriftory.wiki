@@ -32,6 +32,7 @@ Create a one-stop-shop to collect data on items on first touch
 *  create default "no image" image for new items, overwrite on first add
 *  limit photos to 3 on show page, format side by side
 *  create fully RESTful Items controller and routes by making `update subcat` methods private and use callbacks
+* remote asset pipeline issue with item create default image on Heroku
 
 ###Sources
 *  add ability to see distance from current_user by year source was added
